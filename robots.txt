@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shouningrc.cn/sitemap.xml

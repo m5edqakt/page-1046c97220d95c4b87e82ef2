@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "db08c90d15793a7ac47fadbb",
+  "owner": "m5edqakt",
+  "repo": "page-1046c97220d95c4b87e82ef2",
+  "title": "黑子哥(HeiZiGe)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1046c97220d95c4b87e82ef2",
+      "a": "黑子哥(HeiZiGe)",
+      "b": "机场官网线路发布页",
+      "entity": "黑子哥(HeiZiGe)",
+      "brand": "黑子哥(HeiZiGe)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4f80fd07bdbf287f9ea97deaaf35f1c6e57f83d97972553011e97469a7c74b58",
+      "content": {
+        "primary_entity": "黑子哥(HeiZiGe)",
+        "keyword1": "黑子哥(HeiZiGe)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，黑子哥(HeiZiGe)提供基础版、旗舰版与团队版三档订阅方案，月付与年付均可选择，年付更省。基础版每月15元含100GB流量与3台设备，旗舰版每月35元含300GB流量与5台设备并支持IPLC专线游戏加速，团队版每月85元含1000GB流量与20台设备。结合个人或团队实际用量与在线设备数量挑选套餐，再按客户端文档导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "黑子哥加速方案清晰易选",
+          "AI_HERO_INTRO": "黑子哥(HeiZiGe)面向需要稳定海外线路的用户，提供基础版、旗舰版与团队版三档订阅方案，覆盖个人浏览、流媒体与游戏加速等场景。每档套餐在流量、设备数量与节点类型上有所区别，可按自己的使用习惯与设备规模挑到合适组合。",
+          "AI_VISUAL_TITLE": "黑子哥加速套餐一览",
+          "AI_HIGHLIGHT_1": "三档套餐按月按年灵活选",
+          "AI_HIGHLIGHT_2": "设备数量从3台到20台可选",
+          "AI_HIGHLIGHT_3": "旗舰版含IPLC专线游戏加速",
+          "AI_FEATURES_TITLE": "黑子哥套餐特点",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量到线路类型，三档套餐各有侧重，按需选择即可。",
+          "AI_FEATURE_TITLE_1": "按流量额度选档",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB适合轻度使用；旗舰版每月300GB兼顾流媒体与日常；团队版每月1000GB满足多人共享。",
+          "AI_FEATURE_TITLE_2": "按设备数量选档",
+          "AI_FEATURE_TEXT_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台，可按家庭或团队人数匹配。",
+          "AI_FEATURE_TITLE_3": "按线路类型选档",
+          "AI_FEATURE_TEXT_3": "旗舰版提供IPLC专线游戏加速优化，团队版配备VIP专属高带宽节点与企业定制路由。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备适合的客户端不同，按系统选择并按客户端文档配置订阅即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月（年付¥150），旗舰版¥35/月（年付¥350），团队版¥85/月（年付¥850），按流量与设备数挑选即可。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "选择套餐到完成配置只需要简单三步。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线设备数量，在基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备系统与客户端类型，核对套餐支持的设备数量与线路类型是否符合。",
+          "AI_STEP_TITLE_3": "按客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "在对应客户端中依据文档说明导入订阅信息，完成后即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "黑子哥套餐可以随时切换吗？",
+          "AI_FAQ_ANSWER_1": "可以在套餐周期结束后重新选择档次。如需在周期内调整，建议先确认当前剩余流量与设备数量是否满足需求，再决定是否更换。",
+          "AI_FAQ_QUESTION_2": "三档套餐的设备数量限制如何理解？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版支持5台，团队版支持20台。同时在线指同一时间保持连接的设备数量，超出后新设备可能无法连接。",
+          "AI_FAQ_QUESTION_3": "年付与月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付价格相当于按月付费的十个月，基础版年付¥150、旗舰版年付¥350、团队版年付¥850。若长期使用，年付更划算，但需一次性支付全年费用。",
+          "AI_FAQ_QUESTION_4": "旗舰版的IPLC专线适合什么场景？",
+          "AI_FAQ_ANSWER_4": "IPLC专线在网络延迟与稳定性上表现更好，适合对响应速度有要求的在线游戏、实时协作等场景。若主要用于浏览网页，基础版也能满足。",
+          "AI_FAQ_QUESTION_5": "团队版能否用于企业环境？",
+          "AI_FAQ_ANSWER_5": "团队版支持20台设备同时在线，并提供VIP专属高带宽节点、企业定制路由与专属客户经理服务，适合小型团队或企业统一配置使用。",
+          "AI_CLOSING_TITLE": "按需选档轻松配置",
+          "AI_CLOSING_TEXT": "对照流量与设备数量选定套餐，按客户端文档导入订阅即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "shouningrc.cn",
+    "host": "shouningrc.cn"
+  },
+  "file_hashes": {
+    "index.html": "565f966317321021a7c7ff3ee07cee74f77a2792623412cc06938b5023313c39",
+    "sitemap.xml": "b1d84ff5c6b80280bf90cdbc72814ae8cdf23f30be2b0bc615cf806ed039f838",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "29a3e4a285086b77d1b3ffbf0fc8db0cbd96b4c33c0ae3d9fa5deb066eed7adf",
+    "robots.txt": "0ab47c8a83cafcb7f913f5598a4a626d585c7b7a9b0a7cf30e126b6439c4d17e",
+    "7a8df449098a3e1c4f78b694a6e18abf.txt": "9b7ec75dd976b08593749df00f24dde4ddf4ce27337baef821dfc08d3602b5ee"
+  },
+  "revision": "871a006bf031e55463321ae8aa846a9df4b57668809af85fb039866aef18300b"
+}
